@@ -1,0 +1,97 @@
+{
+  "resolvedId": "C:/Users/interstellar/Desktop/flash-card/index.html",
+  "transforms": [
+    {
+      "name": "vite:load-fallback",
+      "result": "<!DOCTYPE html>\n<html lang=\"ru\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n  <link rel=\"stylesheet\" href=\"src/style.css\"/>\n  <script type=\"module\" src=\"src/main.js\"></script>\n  <title>Флеш-карточки</title>\n</head>\n<body>\n  <header class=\"header\">\n    <h1>Флеш-карточки</h1>\n  </header>\n\n  <main class=\"container\">\n    <h2>Название набора</h2>\n\n    <div class=\"card\" id=\"flashcard\">\n      <div class=\"card-inner\">\n        <div class=\"card-front\">\n          <p>карточка 1</p>\n        </div>\n        <div class=\"card-back\">\n          <p>Определение</p>\n        </div>\n      </div>\n    </div>\n\n    <div class=\"controls\">\n      <p>элементы управления</p>\n    </div>\n  </main>\n</body>\n</html>",
+      "start": 1759166848366,
+      "end": 1759166848374,
+      "sourcemaps": null
+    },
+    {
+      "name": "vite:css",
+      "start": 1759166848375,
+      "end": 1759166848375,
+      "order": "normal"
+    },
+    {
+      "name": "vite:esbuild",
+      "start": 1759166848375,
+      "end": 1759166848375,
+      "order": "normal"
+    },
+    {
+      "name": "vite:json",
+      "start": 1759166848375,
+      "end": 1759166848375,
+      "order": "normal"
+    },
+    {
+      "name": "vite:worker",
+      "start": 1759166848375,
+      "end": 1759166848376,
+      "order": "normal"
+    },
+    {
+      "name": "vite:define",
+      "start": 1759166848376,
+      "end": 1759166848376,
+      "order": "normal"
+    },
+    {
+      "name": "vite:css-post",
+      "start": 1759166848376,
+      "end": 1759166848376,
+      "order": "normal"
+    },
+    {
+      "name": "vite:build-html",
+      "result": "import \"vite/modulepreload-polyfill\";\n\nimport \"src/style.css\"\nimport \"src/main.js\"",
+      "start": 1759166848376,
+      "end": 1759166848394,
+      "order": "normal"
+    },
+    {
+      "name": "vite:worker-import-meta-url",
+      "start": 1759166848394,
+      "end": 1759166848395,
+      "order": "normal"
+    },
+    {
+      "name": "vite:asset-import-meta-url",
+      "start": 1759166848395,
+      "end": 1759166848395,
+      "order": "normal"
+    },
+    {
+      "name": "commonjs",
+      "start": 1759166848395,
+      "end": 1759166848395,
+      "order": "normal"
+    },
+    {
+      "name": "vite:dynamic-import-vars",
+      "start": 1759166848395,
+      "end": 1759166848395,
+      "order": "normal"
+    },
+    {
+      "name": "vite:import-glob",
+      "start": 1759166848395,
+      "end": 1759166848395,
+      "order": "normal"
+    },
+    {
+      "name": "vite:build-import-analysis",
+      "start": 1759166848395,
+      "end": 1759166848396,
+      "order": "normal"
+    },
+    {
+      "name": "vite:reporter",
+      "start": 1759166848396,
+      "end": 1759166848397,
+      "order": "normal"
+    }
+  ]
+}
